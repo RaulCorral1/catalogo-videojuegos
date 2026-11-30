@@ -2,9 +2,13 @@
 .idea/
 .vscode/
 
-# Dependencias de Node.js (lo usaremos enseguida)
+# Dependencias de Node.js
 node_modules/
 
 # Archivos de entorno y logs
 .env
 *.log
+
+# Base de datos local
+*.sqlite
+*.db
