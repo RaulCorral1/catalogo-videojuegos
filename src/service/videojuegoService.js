@@ -43,8 +43,8 @@ horas_jugadas = ?,
 precio_actual = ?,
 puntuacion_usuario = ?,
 fecha_compra = ?,
-esta_completado = ?
-plataforma_id = ?,
+esta_completado = ?,
+plataforma_id = ?
 WHERE id = ?`;
 
     const params = [

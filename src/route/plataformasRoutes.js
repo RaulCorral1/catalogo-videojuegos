@@ -2,10 +2,10 @@ const express = require('express');
 const router = express.Router();
 const plataformaController = require('../controller/plataformasController');
 
-router.get('/plataforma', plataformaController.getPlataformas);
-router.get(`/plataforma/:id`, plataformaController.getPlataformaPorId);
-router.post(`/plataforma`,plataformaController.postPlataforma);
-router.put(`/plataforma/:id`, plataformaController.putPlataforma);
-router.delete(`/plataforma/:id`, plataformaController.deletePlataforma);
+router.get('/plataformas', plataformaController.getPlataformas);
+router.get('/plataformas/:id', plataformaController.getPlataformaPorId);
+router.post('/plataformas', plataformaController.postPlataforma);
+router.put('/plataformas/:id', plataformaController.putPlataforma);
+router.delete('/plataformas/:id', plataformaController.deletePlataforma);
 
 module.exports = router;
