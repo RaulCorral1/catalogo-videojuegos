@@ -4,7 +4,7 @@ const videojuegoController = require('../controller/videojuegoController');
 
 router.get('/videojuegos', videojuegoController.getVideojuegos);
 router.get(`/videojuegos/:id`, videojuegoController.getVideojuegoPorId);
-router.post(`/videjuegos`,videojuegoController.postVideojuego);
+router.post(`/videojuegos`,videojuegoController.postVideojuego);
 router.put(`/videojuegos/:id`, videojuegoController.putVideojuego);
 router.delete(`/videojuegos/:id`, videojuegoController.deleteVideojuego);
 

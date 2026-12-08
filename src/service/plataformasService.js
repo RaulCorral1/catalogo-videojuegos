@@ -21,8 +21,7 @@ nombre, fabricante
 
     const params = [
         plataformas.nombre,
-        plataformas.fabricante,
-
+        plataformas.fabricante
     ];
 
     db.run(sql, params, function (err) {
