@@ -16,7 +16,7 @@ const obtenerPorId = (id, callback) => {
 
 const crear = (plataformas, callback) => {
     const sql = `INSERT INTO plataformas (
-nombre, fabricantes
+nombre, fabricante
 ) VALUES (?, ?)`;
 
     const params = [
@@ -33,7 +33,7 @@ nombre, fabricantes
 const actualizar = (id, plataformas, callback) => {
     const sql = `UPDATE plataformas SET
 nombre = ?,
-fabricante = ?,
+fabricante = ?
 WHERE id = ?`;
 
     const params = [
