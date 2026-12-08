@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>GameZone | Catálogo de Videojuegos</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <header>
+            <nav class="cabecera">
+                <h1 class="logo">GameZone</h1>
+
+                <ul class="nav-enlaces">
+                    <li><a href="#Inicio">Inicio</a></li>
+                    <li><a href="#videojuegos">Videojuegos</a></li>
+                    <li><a href="#plataformas">Plataformas</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="Inicio" class="hero">
+                <h2>Tu mundo de videojuegos</h2>
+                <p>Descubre, organiza y explora tu colección de videojuegos.</p>
+                <a href="#videojuegos" class="btn">Explorar catálogo</a>
+            </section>
+
+            <section id="videojuegos" class="section">
+                <h2>Catálogo de videojuegos</h2>
+
+                <div id="lista-videojuegos" class="almacen-juegos">
+                    
+                    <article class="tarjeta-juego">
+                        <h3>LEGO Batman</h3>
+                        <p><strong>Desarrolladora:</strong> TT Games</p>
+                        <p><strong>Plataforma:</strong> PlayStation</p>
+                        <p><strong>Horas jugadas:</strong> 12</p>
+                        <p><strong>Precio actual:</strong> 24.99€</p>
+                        <p><strong>Puntuación:</strong> 7.9</p>
+                        <p><strong>Fecha de compra:</strong> 14/04/2024</p>
+                        <p><strong>Completado:</strong> Sí</p>
+                        <div class="botones-juego">
+                            <a href="#detalle-batman">Ver detalles</a>
+                            <a href="#editar-batman">Editar</a>
+                            <a href="#eliminar-batman">Eliminar</a>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-juego">
+                        <h3>Mario Kart</h3>
+                        <p><strong>Desarrolladora:</strong>Nintendo</p>
+                        <p><strong>Plataforma:</strong> Nintendo Switch</p>
+                        <p><strong>Horas jugadas:</strong> 26</p>
+                        <p><strong>Precio actual:</strong> 44.99€</p>
+                        <p><strong>Puntuación:</strong> 8.7</p>
+                        <p><strong>Fecha de compra:</strong> 15/05/2025</p>
+                        <p><strong>Completado:</strong> No</p>
+                        <div class="botones-juego">
+                            <a href="#detalle-mario">Ver detalles</a>
+                            <a href="#editar-mario">Editar</a>
+                            <a href="#eliminar-mario">Eliminar</a>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-juego">
+                        <h3>NBA 2K26</h3>
+                        <p><strong>Desarrolladora:</strong> Visual Concepts</p>
+                        <p><strong>Plataforma:</strong> PlayStation 5</p>
+                        <p><strong>Horas jugadas:</strong> 54</p>
+                        <p><strong>Precio actual:</strong> 69.99€</p>
+                        <p><strong>Puntuación:</strong> 8.2</p>
+                        <p><strong>Fecha de compra:</strong> 16/06/2026</p>
+                        <p><strong>Completado:</strong> No</p>
+                        <div class="botones-juego">
+                            <a href="#detalle-nba">Ver detalles</a>
+                            <a href="#editar-nba">Editar</a>
+                            <a href="#eliminar-nba">Eliminar</a>
+                        </div>
+                    </article>
+
+
+                </div>
+            </section>
+
+            <section id="plataformas" class="section">
+                <h2>Plataformas</h2>
+
+                <div id="lista-plataformas" class="almacen-plataformas">
+
+                    <article class="tarjeta-plataforma">
+                        <h3>PlayStation 5</h3>
+                        <p><strong>Fabricante:</strong> Sony</p>
+                        <p><strong>Tipo:</strong> Consola de sobremesa</p>
+                    </article>
+
+                    <article class="tarjeta-plataforma">
+                        <h3>Nintendo Switch</h3>
+                        <p><strong>Fabricante:</strong> Nintendo</p>
+                        <p><strong>Tipo:</strong> Consola híbrida</p>
+                    </article>
+
+                    <article class="tarjeta-plataforma">
+                        <h3>Xbox Series X</h3>
+                        <p><strong>Fabricante:</strong> Microsoft</p>
+                        <p><strong>Tipo:</strong> Consola de sobremesa</p>
+                    </article>
+
+                </div>
+            </section>
+
+            <section id="anadir-videojuego" class="section">
+                <h2>Añadir un videojuego</h2>
+
+                <form>
+                    <div>
+                        <label for="titulo">Nombre del videojuego:</label>
+                        <input type="text" id="titulo" name="titulo" required>
+                    </div>
+
+                    <div>
+                        <label for="desarrolladora">Desarrolladora:</label>
+                        <input type="text" id="desarrolladora" name="desarrolladora" required>
+                    </div>
+
+                    <div>
+                        <label for="plataforma">Plataforma:</label>
+                        <input type="text" id="plataforma" name="plataforma" required>
+                    </div>
+
+                    <div>
+                        <label for="horas">Horas jugadas:</label>
+                        <input type="number" id="horas" name="horas" min="0">
+                    </div>
+
+                    <div>
+                        <label for="precio">Precio actual (€):</label>
+                        <input type="number" id="precio" name="precio" min="0" step="0.01">
+                    </div>
+
+                    <div>
+                        <label for="puntuacion">Puntuación:</label>
+                        <input type="number" id="puntuacion" name="puntuacion" min="0" max="10" step="0.1">
+                    </div>
+
+                    <div>
+                        <label for="fecha">Fecha de compra:</label>
+                        <input type="date" id="fecha" name="fecha">
+                    </div>
+
+                    <div>
+                        <label for="completado">¿Has completado el videojuego?</label>
+                        <select id="completado" name="completado">
+                            <option value="si">Sí</option>
+                            <option value="no">No</option>
+                        </select>
+                    </div>
+
+                    <button type="submit">Añadir videojuego</button>
+                </form>
+            </section>
+            
+            <section id="editar-videojuego" class="section">
+                <h2>Editar videojuego</h2>
+
+                <form>
+                    <div>
+                        <label for="editar-titulo">Nombre del videojuego:</label>
+                        <input type="text" id="editar-titulo" name="titulo" value="LEGO Batman" required>
+                    </div>
+
+                    <div>
+                        <label for="editar-desarrolladora">Desarrolladora:</label>
+                        <input type="text" id="editar-desarrolladora" name="desarrolladora" value="TT Games" required>
+                    </div>
+
+                    <div>
+                        <label for="editar-plataforma">Plataforma:</label>
+                        <input type="text" id="editar-plataforma" name="plataforma" value="PlayStation" required>
+                    </div>
+
+                    <div>
+                        <label for="editar-horas">Horas jugadas:</label>
+                        <input type="number" id="editar-horas" name="horas" value="12" min="0">
+                    </div>
+
+                    <div>
+                        <label for="editar-precio">Precio actual (€):</label>
+                        <input type="number" id="editar-precio" name="precio" value="24.99" min="0" step="0.01">
+                    </div>
+
+                    <div>
+                        <label for="editar-puntuacion">Puntuación:</label>
+                        <input type="number" id="editar-puntuacion" name="puntuacion" value="7.9" min="0" max="10" step="0.1">
+                    </div>
+
+                    <div>
+                        <label for="editar-fecha">Fecha de compra:</label>
+                        <input type="date" id="editar-fecha" name="fecha" value="2024-04-14">
+                    </div>
+
+                    <div>
+                        <label for="editar-completado">¿Has completado el videojuego?</label>
+                        <select id="editar-completado" name="completado">
+                            <option value="si" selected>Sí</option>
+                            <option value="no">No</option>
+                        </select>
+                    </div>
+
+                    <button type="submit">Guardar cambios</button>
+                </form>
+            </section>
+
+        </main>
+        <footer>
+            <p>GameZone - Catálogo de Videojuegos</p>
+        </footer>
+    </body>
+</html>
