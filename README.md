@@ -1,4 +1,5 @@
-# GameZone - Catálogo de videojuegos
+# GameZone - Catálogo de videojuegos 
+Versión 1.0
 
 ## Descripción
 

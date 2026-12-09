@@ -1,18 +1,25 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
     color: #222222;
+    background-color: rgba(170, 167, 167, 0.575);
     margin: 0;
     padding: 0;
 }
 
 .cabecera {
-    background-color: #222222;
+    background-color: black;
     color: white;
     padding: 15px 30px;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     align-items: center;
+    position: relative;
+}
+
+.logo-enlace {
+    position: absolute;
+    left: 70%;
+    transform: translateX(50%);
 }
 
 .logo {
@@ -40,7 +47,10 @@ body {
 }
 
 .hero {
-    background-color: #333333;
+     background-image: url("../ps.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
     color: white;
     text-align: center;
     padding: 40px 20px;
