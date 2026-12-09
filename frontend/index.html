@@ -9,7 +9,9 @@
     <body>
         <header>
             <nav class="cabecera">
-                <h1 class="logo">GameZone</h1>
+                <a href="#Inicio" class="logo-enlace">
+                    <h1 class="logo">GameZone</h1>
+                </a>
 
                 <ul class="nav-enlaces">
                     <li><a href="#Inicio">Inicio</a></li>
@@ -41,9 +43,9 @@
                         <p><strong>Fecha de compra:</strong> 14/04/2024</p>
                         <p><strong>Completado:</strong> Sí</p>
                         <div class="botones-juego">
-                            <a href="detalle.html">Ver detalles</a>
-                            <a href="#editar-batman">Editar</a>
-                            <a href="#eliminar-batman">Eliminar</a>
+                            <a href="detalle.html#batman">Ver detalles</a>
+                            <a href="#editar-videojuego">Editar</a>
+                            <a href="#eliminar-videojuego">Eliminar</a>
                         </div>
                     </article>
 
@@ -57,9 +59,9 @@
                         <p><strong>Fecha de compra:</strong> 15/05/2025</p>
                         <p><strong>Completado:</strong> No</p>
                         <div class="botones-juego">
-                            <a href="#detalle-mario">Ver detalles</a>
-                            <a href="#editar-mario">Editar</a>
-                            <a href="#eliminar-mario">Eliminar</a>
+                            <a href="detalle.html#mario">Ver detalles</a>
+                            <a href="#editar-videojuego">Editar</a>
+                            <a href="#eliminar-videojuego">Eliminar</a>
                         </div>
                     </article>
 
@@ -73,9 +75,9 @@
                         <p><strong>Fecha de compra:</strong> 16/06/2026</p>
                         <p><strong>Completado:</strong> No</p>
                         <div class="botones-juego">
-                            <a href="#detalle-nba">Ver detalles</a>
-                            <a href="#editar-nba">Editar</a>
-                            <a href="#eliminar-nba">Eliminar</a>
+                            <a href="detalle.html#nba">Ver detalles</a>
+                            <a href="#editar-videojuego">Editar</a>
+                            <a href="#eliminar-videojuego">Eliminar</a>
                         </div>
                     </article>
 
@@ -92,18 +94,27 @@
                         <h3>PlayStation 5</h3>
                         <p><strong>Fabricante:</strong> Sony</p>
                         <p><strong>Tipo:</strong> Consola de sobremesa</p>
+                        <div class="botones-juego">
+                            <a href="#eliminar-plataforma">Eliminar</a>
+                        </div>
                     </article>
 
                     <article class="tarjeta-plataforma">
                         <h3>Nintendo Switch</h3>
                         <p><strong>Fabricante:</strong> Nintendo</p>
                         <p><strong>Tipo:</strong> Consola híbrida</p>
+                        <div class="botones-juego">
+                            <a href="#eliminar-plataforma">Eliminar</a>
+                        </div>
                     </article>
 
                     <article class="tarjeta-plataforma">
                         <h3>Xbox Series X</h3>
                         <p><strong>Fabricante:</strong> Microsoft</p>
                         <p><strong>Tipo:</strong> Consola de sobremesa</p>
+                        <div class="botones-juego">
+                            <a href="#eliminar-plataforma">Eliminar</a>
+                        </div>
                     </article>
 
                 </div>
@@ -209,6 +220,32 @@
 
                     <button type="submit">Guardar cambios</button>
                 </form>
+            </section>
+
+            <section id="eliminar-videojuego" class="ventana-confirmacion">
+                <div class="contenido-confirmacion">
+                    <h2>¿Eliminar videojuego?</h2>
+                    <p>¿Estás seguro de que quieres eliminar este videojuego?</p>
+                    <p>Esta acción no se puede deshacer.</p>
+
+                    <div class="botones-confirmacion">
+                        <a href="#videojuegos" class="btn-cancelar">Cancelar</a>
+                        <a href="#videojuegos" class="btn-eliminar">Confirmar eliminación</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="eliminar-plataforma" class="ventana-confirmacion">
+                <div class="contenido-confirmacion">
+                    <h2>¿Eliminar plataforma?</h2>
+                    <p>¿Estás seguro de que quieres eliminar esta plataforma?</p>
+                    <p>Esta acción no se puede deshacer.</p>
+
+                    <div class="botones-confirmacion">
+                        <a href="#plataformas" class="btn-cancelar">Cancelar</a>
+                        <a href="#plataformas" class="btn-eliminar">Confirmar eliminación</a>
+                    </div>
+                </div>
             </section>
 
         </main>
