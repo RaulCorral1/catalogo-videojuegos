@@ -7,6 +7,8 @@ GameZone es una aplicación web diseñada para gestionar un catálogo personal d
 
 El proyecto permite almacenar información sobre videojuegos, como su título, desarrolladora, horas jugadas, precio actual, puntuación, fecha de compra y si están completados.
 
+
+
 También permite gestionar las diferentes plataformas de videojuegos.
 
 ## Tecnologías utilizadas

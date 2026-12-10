@@ -19,6 +19,7 @@ db.serialize(() => {
         id INTEGER PRIMARY KEY AUTOINCREMENT,
         titulo TEXT NOT NULL,
         desarrolladora TEXT NOT NULL,
+        personaje_principal TEXT NOT NULL,
         horas_jugadas INTEGER,
         precio_actual REAL,
         puntuacion_usuario REAL,

@@ -16,12 +16,13 @@ const obtenerPorId = (id, callback) => {
 
 const crear = (videojuego, callback) => {
     const sql = `INSERT INTO videojuegos (
-titulo, desarrolladora, horas_jugadas, precio_actual, puntuacion_usuario, fecha_compra, esta_completado, plataforma_id
-) VALUES (?, ?, ?, ?, ?, ?, ?, ?)`;
+titulo, desarrolladora, personaje_principal, horas_jugadas, precio_actual, puntuacion_usuario, fecha_compra, esta_completado, plataforma_id
+) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`;
 
     const params = [
         videojuego.titulo,
         videojuego.desarrolladora,
+        videojuego.personaje_principal,
         videojuego.horas_jugadas,
         videojuego.precio_actual,
         videojuego.puntuacion_usuario,
@@ -39,6 +40,7 @@ const actualizar = (id, videojuego, callback) => {
     const sql = `UPDATE videojuegos SET
 titulo = ?,
 desarrolladora = ?,
+personaje_principal = ?,
 horas_jugadas = ?,
 precio_actual = ?,
 puntuacion_usuario = ?,
@@ -50,6 +52,7 @@ WHERE id = ?`;
     const params = [
         videojuego.titulo,
         videojuego.desarrolladora,
+        videojuego.personaje_principal,
         videojuego.horas_jugadas,
         videojuego.precio_actual,
         videojuego.puntuacion_usuario,
