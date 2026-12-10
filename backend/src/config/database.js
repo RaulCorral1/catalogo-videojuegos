@@ -25,6 +25,7 @@ db.serialize(() => {
         fecha_compra TEXT,
         esta_completado INTEGER,
         plataforma_id INTEGER,
+        genero TEXT NOT NULL,
         FOREIGN KEY (plataforma_id) REFERENCES plataformas(id)
     )`);
 
