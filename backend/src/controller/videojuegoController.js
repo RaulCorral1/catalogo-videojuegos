@@ -30,8 +30,8 @@ const getVideojuegoPorId = (req, res) => {
 const postVideojuego = (req, res) => {
     const nuevoJuego = req.body;
 
-    if (!nuevoJuego.titulo || !nuevoJuego.desarrolladora) {
-        return res.status(400).json({ error: 'El titulo y la desarrolladora son obligatorios' });
+    if (!nuevoJuego.titulo || !nuevoJuego.desarrolladora || !nuevoJuego.genero) {
+        return res.status(400).json({ error: 'El titulo, la desarrolladora y el género son obligatorios' });
     }
 
     if (nuevoJuego.precio_actual !== undefined && (isNaN(nuevoJuego.precio_actual) || nuevoJuego.precio_actual < 0)) {
@@ -58,8 +58,8 @@ const putVideojuego = (req, res) => {
         return res.status(400).json({ error: 'El ID debe ser un numero valido' });
     }
 
-    if (!datosActualizados.titulo || !datosActualizados.desarrolladora) {
-        return res.status(400).json({ error: 'El titulo y la desarrolladora son obligatorios' });
+    if (!datosActualizados.titulo || !datosActualizados.desarrolladora || !datosActualizados.genero) {
+        return res.status(400).json({ error: 'El titulo, la desarrolladora y el genero son obligatorios' });
     }
 
     videojuegoService.actualizar(id, datosActualizados, (err, resultado) => {
